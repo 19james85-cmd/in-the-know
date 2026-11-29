@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:30:58.960158+00:00",
+ "generated": "2026-11-29T20:51:21.861061+00:00",
  "window_hours": 24,
  "feeds": [
   {
@@ -11,19 +11,19 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
    "source": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -35,7 +35,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -65,32 +65,32 @@
  ],
  "items": [
   {
-   "source": "BleepingComputer",
-   "title": "College Board confirms data breach after unauthorized password changes",
-   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "published": "2026-11-28T17:45:59+00:00",
-   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]"
+   "source": "CyberScoop",
+   "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+   "published": "2026-11-29T18:49:02+00:00",
+   "summary": "Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break. The post Cryptographers form review group in the midst of rumors over encryption discoveries appeared first on CyberScoop ."
   },
   {
    "source": "BleepingComputer",
-   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-   "published": "2026-11-28T15:32:49+00:00",
-   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "published": "2026-11-29T15:16:42+00:00",
+   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]"
   },
   {
-   "source": "The Hacker News",
-   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-   "published": "2026-11-28T08:08:11+00:00",
-   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email"
+   "source": "BleepingComputer",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "published": "2026-11-29T14:20:29+00:00",
+   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]"
   },
   {
-   "source": "Cybersecurity Dive",
-   "title": "SAP investigates suspected attack impacting source code",
-   "url": "https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/",
-   "published": "2026-11-27T22:06:30+00:00",
-   "summary": "The software giant is responding to a breach that allowed unknown attackers to gain access to its GitHub environment."
+   "source": "SecurityWeek",
+   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+   "published": "2026-11-29T08:30:58+00:00",
+   "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek ."
   }
  ]
 }
