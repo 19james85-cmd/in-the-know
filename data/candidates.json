@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:51:16.406658+00:00",
+ "generated": "2026-12-06T20:53:08.323073+00:00",
  "window_hours": 24,
  "feeds": [
   {
@@ -11,7 +11,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "count": 7,
+   "count": 0,
    "error": null
   },
   {
@@ -23,7 +23,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
@@ -35,7 +35,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
@@ -47,7 +47,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "count": 5,
+   "count": 3,
    "error": null
   },
   {
@@ -66,94 +66,31 @@
  "items": [
   {
    "source": "BleepingComputer",
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "published": "2026-12-05T20:33:30+00:00",
-   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "published": "2026-12-06T18:36:49+00:00",
+   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]"
   },
   {
    "source": "BleepingComputer",
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "published": "2026-12-05T19:29:11+00:00",
-   "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]"
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "published": "2026-12-06T17:23:14+00:00",
+   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]"
   },
   {
-   "source": "SecurityWeek",
-   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-   "published": "2026-12-05T18:48:22+00:00",
-   "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek ."
-  },
-  {
-   "source": "The Hacker News",
-   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "published": "2026-12-05T18:12:30+00:00",
-   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "published": "2026-12-05T17:28:53+00:00",
-   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them."
+   "source": "CyberScoop",
+   "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+   "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+   "published": "2026-12-06T15:27:03+00:00",
+   "summary": "The joint statement strongly suggests that a cryptography apocalypse is not imminent, but the companies still recommended faster post-quantum migration. The post OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’ appeared first on CyberScoop ."
   },
   {
    "source": "BleepingComputer",
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "published": "2026-12-05T15:05:15+00:00",
-   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "published": "2026-12-05T14:10:19+00:00",
-   "summary": "[...]"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "published": "2026-12-05T11:17:01+00:00",
-   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "The State of Cybersecurity in the Age of AI",
-   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-   "published": "2026-12-05T11:16:48+00:00",
-   "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "published": "2026-12-05T11:04:59+00:00",
-   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "published": "2026-12-05T05:55:22+00:00",
-   "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "published": "2026-12-05T05:51:09+00:00",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)"
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "G.SKILL website hacked to distribute malware in software downloads",
-   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "published": "2026-12-04T21:56:42+00:00",
-   "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]"
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "published": "2026-12-06T15:13:25+00:00",
+   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]"
   }
  ]
 }
