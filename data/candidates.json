@@ -1,41 +1,41 @@
 {
- "generated": "2026-12-06T20:53:08.323073+00:00",
+ "generated": "2026-12-08T02:31:56.674233+00:00",
  "window_hours": 24,
  "feeds": [
   {
    "source": "CISA",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": null
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "count": 0,
+   "count": 8,
    "error": null
   },
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "count": 0,
+   "count": 4,
    "error": null
   },
   {
    "source": "SecurityWeek",
    "ok": true,
-   "count": 0,
+   "count": 8,
    "error": null
   },
   {
    "source": "Dark Reading",
    "ok": true,
-   "count": 0,
+   "count": 4,
    "error": null
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "count": 1,
+   "count": 3,
    "error": null
   },
   {
@@ -47,7 +47,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "count": 3,
+   "count": 11,
    "error": null
   },
   {
@@ -66,31 +66,276 @@
  "items": [
   {
    "source": "BleepingComputer",
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "published": "2026-12-06T18:36:49+00:00",
-   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]"
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "published": "2026-12-08T01:25:53+00:00",
+   "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+   "published": "2026-12-07T22:53:21+00:00",
+   "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable."
   },
   {
    "source": "BleepingComputer",
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "published": "2026-12-06T17:23:14+00:00",
-   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]"
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "published": "2026-12-07T22:32:02+00:00",
+   "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "published": "2026-12-07T22:15:18+00:00",
+   "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+   "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+   "published": "2026-12-07T21:35:47+00:00",
+   "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks."
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "published": "2026-12-07T20:30:40+00:00",
+   "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]"
   },
   {
    "source": "CyberScoop",
-   "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
-   "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
-   "published": "2026-12-06T15:27:03+00:00",
-   "summary": "The joint statement strongly suggests that a cryptography apocalypse is not imminent, but the companies still recommended faster post-quantum migration. The post OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’ appeared first on CyberScoop ."
+   "title": "Coordinated scam center compound crackdown in Asia nets arrests, IP address disconnections",
+   "url": "https://cyberscoop.com/fbi-silent-push-operation-blackout-scam-centers-bangkok/",
+   "published": "2026-12-07T20:00:00+00:00",
+   "summary": "The FBI, Thai police and the private sector teamed up in a region of the world where much scam center activity is centered. The post Coordinated scam center compound crackdown in Asia nets arrests, IP address disconnections appeared first on CyberScoop ."
   },
   {
    "source": "BleepingComputer",
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "published": "2026-12-06T15:13:25+00:00",
-   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]"
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "published": "2026-12-07T18:25:28+00:00",
+   "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+   "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+   "published": "2026-12-07T18:20:28+00:00",
+   "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead."
+  },
+  {
+   "source": "The Hacker News",
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "published": "2026-12-07T17:50:04+00:00",
+   "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "published": "2026-12-07T16:12:42+00:00",
+   "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get"
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "published": "2026-12-07T15:55:18+00:00",
+   "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions."
+  },
+  {
+   "source": "Cybersecurity Dive",
+   "title": "AI encryption research spurs government-industry clash over potential restrictions",
+   "url": "https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/",
+   "published": "2026-12-07T15:53:24+00:00",
+   "summary": "Industry heavyweights and independent experts insist research controls would hurt national security."
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "published": "2026-12-07T15:00:10+00:00",
+   "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "published": "2026-12-07T14:51:42+00:00",
+   "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "published": "2026-12-07T14:26:42+00:00",
+   "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek ."
+  },
+  {
+   "source": "Cybersecurity Dive",
+   "title": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
+   "url": "https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/",
+   "published": "2026-12-07T14:24:44+00:00",
+   "summary": "Attackers said they stole nearly 3 million patient records spanning 169 gigabytes of data."
+  },
+  {
+   "source": "CyberScoop",
+   "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+   "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
+   "published": "2026-12-07T14:00:00+00:00",
+   "summary": "Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback. The post Apereo hacks show how hard an experienced hacker can go with open-source AI tools appeared first on CyberScoop ."
+  },
+  {
+   "source": "The Hacker News",
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "published": "2026-12-07T13:44:30+00:00",
+   "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "published": "2026-12-07T13:25:47+00:00",
+   "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek ."
+  },
+  {
+   "source": "The Hacker News",
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "published": "2026-12-07T12:56:26+00:00",
+   "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network."
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "US Power Giant NRG Reveals Customer Data Theft",
+   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "published": "2026-12-07T12:49:10+00:00",
+   "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek ."
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "published": "2026-12-07T12:21:42+00:00",
+   "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "published": "2026-12-07T12:00:38+00:00",
+   "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek ."
+  },
+  {
+   "source": "CISA",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk est"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "published": "2026-12-07T11:39:40+00:00",
+   "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice ("
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "published": "2026-12-07T11:18:27+00:00",
+   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "published": "2026-12-07T11:03:36+00:00",
+   "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek ."
+  },
+  {
+   "source": "CyberScoop",
+   "title": "The FBI wants machine-speed defense. Can you trust the machine?",
+   "url": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/",
+   "published": "2026-12-07T11:00:00+00:00",
+   "summary": "Countershift asks organizations to move faster against AI attacks, but speed without accuracy just breaks things faster. The post The FBI wants machine-speed defense. Can you trust the machine? appeared first on CyberScoop ."
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "published": "2026-12-07T10:49:47+00:00",
+   "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek ."
+  },
+  {
+   "source": "Cybersecurity Dive",
+   "title": "3 ways to rearchitect identity for the agentic era",
+   "url": "https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213/",
+   "published": "2026-12-07T10:00:00+00:00",
+   "summary": "AI agents broke traditional identity. Time to shift to continuous visibility and control."
+  },
+  {
+   "source": "Cybersecurity Dive",
+   "title": "Rearchitecting the security data layer: “Feeding the AI machine”",
+   "url": "https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044/",
+   "published": "2026-12-07T10:00:00+00:00",
+   "summary": "Agentic AI is outpacing legacy SIEMs, pushing security teams to rebuild their data layer from the ground up. Here s what that migration actually takes."
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "published": "2026-12-07T09:35:00+00:00",
+   "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek ."
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-07T09:34:17+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "published": "2026-12-07T08:30:41+00:00",
+   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "published": "2026-12-07T08:28:10+00:00",
+   "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "published": "2026-12-07T07:48:45+00:00",
+   "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek ."
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "published": "2026-12-07T06:16:21+00:00",
+   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "published": "2026-12-07T05:42:14+00:00",
+   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,"
   }
  ]
 }
