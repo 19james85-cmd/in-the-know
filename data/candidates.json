@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:36:31.627058+00:00",
+ "generated": "2026-12-23T19:16:06.340224+00:00",
  "window_hours": 24,
  "feeds": [
   {
@@ -11,31 +11,31 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "count": 10,
+   "count": 12,
    "error": null
   },
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null
   },
   {
    "source": "SecurityWeek",
    "ok": true,
-   "count": 10,
+   "count": 5,
    "error": null
   },
   {
    "source": "Dark Reading",
    "ok": true,
-   "count": 2,
+   "count": 5,
    "error": null
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "count": 7,
+   "count": 3,
    "error": null
   },
   {
@@ -53,7 +53,7 @@
   {
    "source": "Krebs on Security",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": null
   },
   {
@@ -65,291 +65,263 @@
  ],
  "items": [
   {
+   "source": "Dark Reading",
+   "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+   "published": "2027-02-09T16:00:00+00:00",
+   "summary": ""
+  },
+  {
    "source": "BleepingComputer",
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "published": "2026-12-22T18:50:58+00:00",
-   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "published": "2026-12-23T18:33:14+00:00",
+   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]"
   },
   {
    "source": "CyberScoop",
-   "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
-   "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
-   "published": "2026-12-22T17:49:30+00:00",
-   "summary": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of customer, employee data appeared first on CyberScoop ."
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "published": "2026-12-22T17:42:41+00:00",
-   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "published": "2026-12-22T17:31:20+00:00",
-   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure"
-  },
-  {
-   "source": "CyberScoop",
-   "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
-   "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
-   "published": "2026-12-22T17:06:17+00:00",
-   "summary": "The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware. The post Apple patches iPhone flaws, including one suspected in targeted attacks appeared first on CyberScoop ."
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-   "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-   "published": "2026-12-22T16:33:51+00:00",
-   "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek ."
+   "title": "House leaders press financial industry on quantum-era encryption",
+   "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
+   "published": "2026-12-23T18:15:10+00:00",
+   "summary": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a \"cryptographic sprint\" toward post-quantum encryption. The post House leaders press financial industry on quantum-era encryption appeared first on CyberScoop ."
   },
   {
    "source": "BleepingComputer",
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "published": "2026-12-22T16:32:08+00:00",
-   "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]"
-  },
-  {
-   "source": "Cybersecurity Dive",
-   "title": "Enterprises find technical debt lurking in AI-generated code",
-   "url": "https://www.cybersecuritydive.com/news/enterprises-technical-debt-generated-code/886575/",
-   "published": "2026-12-22T16:00:00+00:00",
-   "summary": "Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian."
-  },
-  {
-   "source": "CyberScoop",
-   "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
-   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-   "published": "2026-12-22T15:46:05+00:00",
-   "summary": "The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop ."
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "published": "2026-12-22T15:36:47+00:00",
-   "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]"
-  },
-  {
-   "source": "Cybersecurity Dive",
-   "title": "Senate leaves Trump’s cyber posts unfilled, prolonging leadership void at perilous moment",
-   "url": "https://www.cybersecuritydive.com/news/trump-cyber-nominees-senate-white-house-leadership-void/886549/",
-   "published": "2026-12-22T15:15:00+00:00",
-   "summary": "Experts urged the president to pick mainstream nominees with broader support."
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "published": "2026-12-22T14:53:38+00:00",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Game Over: Continue?",
-   "url": "https://www.securityweek.com/game-over-continue/",
-   "published": "2026-12-22T14:30:00+00:00",
-   "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek ."
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-   "published": "2026-12-22T13:47:29+00:00",
-   "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI's New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek ."
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-   "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-   "published": "2026-12-22T13:33:46+00:00",
-   "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek ."
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-   "published": "2026-12-22T12:26:58+00:00",
-   "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek ."
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-   "published": "2026-12-22T12:18:55+00:00",
-   "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek ."
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Archetyp dark web marketplace admin gets nine years in prison",
-   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-   "published": "2026-12-22T12:17:34+00:00",
-   "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "published": "2026-12-22T12:01:04+00:00",
-   "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-   "published": "2026-12-22T12:00:00+00:00",
-   "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation."
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
-   "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
-   "published": "2026-12-22T11:52:33+00:00",
-   "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek ."
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-   "published": "2026-12-22T11:11:31+00:00",
-   "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
-  },
-  {
-   "source": "CyberScoop",
-   "title": "Beijing is recruiting the engineers behind American AI",
-   "url": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
-   "published": "2026-12-22T11:00:00+00:00",
-   "summary": "Sanctions against MiraclePlus reveal how Beijing operates a systemic talent-recruitment pipeline targeting American AI engineers, forcing U.S. companies to look beyond individual employees and scrutinize the backers behind them. The post Beijing is recruiting the engineers behind American AI appeared first on CyberScoop ."
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-   "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-   "published": "2026-12-22T10:50:26+00:00",
-   "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs' Pricing for Cyber Defense appeared first on SecurityWeek ."
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "published": "2026-12-22T10:05:05+00:00",
-   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-   "published": "2026-12-22T09:44:41+00:00",
-   "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek ."
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "published": "2026-12-22T09:01:11+00:00",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-   "published": "2026-12-22T08:51:20+00:00",
-   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "published": "2026-12-22T07:33:08+00:00",
-   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two"
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-   "published": "2026-12-22T07:06:58+00:00",
-   "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek ."
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "published": "2026-12-22T02:39:40+00:00",
-   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "published": "2026-12-22T02:28:11+00:00",
-   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access"
-  },
-  {
-   "source": "The Hacker News",
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "published": "2026-12-22T02:26:28+00:00",
-   "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working"
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "published": "2026-12-23T17:40:49+00:00",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]"
   },
   {
    "source": "Dark Reading",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
-   "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-   "published": "2026-12-21T23:18:38+00:00",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced."
-  },
-  {
-   "source": "Krebs on Security",
-   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-   "published": "2026-12-21T23:05:56+00:00",
-   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google."
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "published": "2026-12-21T23:00:16+00:00",
-   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]"
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "published": "2026-12-23T17:05:31+00:00",
+   "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers."
   },
   {
    "source": "CyberScoop",
-   "title": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
-   "url": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/",
-   "published": "2026-12-21T22:03:55+00:00",
-   "summary": "Federal prosecutors charged the men with running BreachForums and extorting dozens of companies under the ShinyHunters moniker, demanding more than $30 million in ransoms. The post Unsealed indictment names 2 more members of ShinyHunters hacking group appeared first on CyberScoop ."
+   "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+   "published": "2026-12-23T16:55:31+00:00",
+   "summary": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them. The post Palo Alto Networks to buy offensive AI security startup Terra Security appeared first on CyberScoop ."
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "published": "2026-12-23T16:50:51+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "published": "2026-12-23T16:09:00+00:00",
+   "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is"
+  },
+  {
+   "source": "Cybersecurity Dive",
+   "title": "Orlando Health reports cyber incident disrupting phones, IT systems",
+   "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/",
+   "published": "2026-12-23T16:00:00+00:00",
+   "summary": "The health system, which operates across Florida, Alabama and Puerto Rico, hasn't disclosed how many locations were affected as it works to restore its systems."
+  },
+  {
+   "source": "Cybersecurity Dive",
+   "title": "Congress tees up cybersecurity help for water utilities in 2 major bills",
+   "url": "https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/",
+   "published": "2026-12-23T15:47:00+00:00",
+   "summary": "Lawmakers authorized aid that experts say is long overdue but the programs still need funding."
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "published": "2026-12-23T15:43:25+00:00",
+   "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "published": "2026-12-23T15:29:06+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "published": "2026-12-23T15:00:10+00:00",
+   "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
+  },
+  {
+   "source": "Cybersecurity Dive",
+   "title": "Erie Insurance discloses operations disruption, data theft from cyberattack",
+   "url": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/",
+   "published": "2026-12-23T14:44:00+00:00",
+   "summary": "The incident is the latest in a series of recent attacks hitting insurance and financial services firms."
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "published": "2026-12-23T13:54:39+00:00",
+   "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "published": "2026-12-23T13:49:52+00:00",
+   "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek ."
+  },
+  {
+   "source": "The Hacker News",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "published": "2026-12-23T12:56:04+00:00",
+   "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "published": "2026-12-23T12:16:48+00:00",
+   "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "published": "2026-12-23T12:09:21+00:00",
+   "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "published": "2026-12-23T11:49:58+00:00",
+   "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek ."
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Why Helpdesk Verification Has to Work Both Ways",
+   "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "published": "2026-12-23T11:43:04+00:00",
+   "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "published": "2026-12-23T11:41:17+00:00",
+   "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "published": "2026-12-23T10:40:05+00:00",
+   "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "published": "2026-12-23T10:00:46+00:00",
+   "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a"
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "published": "2026-12-23T09:34:17+00:00",
+   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "published": "2026-12-23T09:22:29+00:00",
+   "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek ."
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "published": "2026-12-23T09:15:10+00:00",
+   "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek ."
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "published": "2026-12-23T08:30:49+00:00",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "published": "2026-12-23T08:21:46+00:00",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted"
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "published": "2026-12-23T08:06:55+00:00",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that"
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "published": "2026-12-23T06:47:22+00:00",
+   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek ."
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "published": "2026-12-22T22:32:06+00:00",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]"
   },
   {
    "source": "Dark Reading",
-   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-   "published": "2026-12-21T21:48:37+00:00",
-   "summary": "A phony live coding challenge posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps."
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "published": "2026-12-22T22:27:55+00:00",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace."
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Identity Security 2027: Four Predictions and Recommendations",
+   "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+   "published": "2026-12-22T21:30:16+00:00",
+   "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year."
   },
   {
    "source": "BleepingComputer",
-   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-   "published": "2026-12-21T21:02:55+00:00",
-   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]"
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "published": "2026-12-22T21:25:12+00:00",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]"
   },
   {
    "source": "CyberScoop",
-   "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
-   "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
-   "published": "2026-12-21T20:35:50+00:00",
-   "summary": "The authorization goes through June, putting a more lasting overhaul in the hands of Democrats. The post Section 702 spying powers re-upped temporarily, with some changes and an uncertain future appeared first on CyberScoop ."
+   "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+   "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
+   "published": "2026-12-22T19:43:22+00:00",
+   "summary": "The post AI agents are accelerating cyberattacks against states. Can they keep up? appeared first on CyberScoop ."
   },
   {
-   "source": "CyberScoop",
-   "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
-   "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
-   "published": "2026-12-21T19:59:49+00:00",
-   "summary": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage. The post The AI-powered attack wave is real, but it's built on old mistakes appeared first on CyberScoop ."
+   "source": "Dark Reading",
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "published": "2026-12-22T19:22:06+00:00",
+   "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction."
   }
  ]
 }
